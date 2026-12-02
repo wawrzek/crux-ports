@@ -5,16 +5,16 @@
 
 
 name=solaar
-version=1.1.19
-release=4
+version=1.1.20
+release=1
 source=(https://github.com/pwr-Solaar/Solaar/archive/refs/tags/$version.tar.gz)
 
 build() {
-  cd Solaar-$version
-  /usr/bin/python3 setup.py build --build-lib=build/python
-  /usr/bin/python3 setup.py build --build-lib=build/python \
-    install --root=$PKG --optimize=1 --skip-build
-  mkdir -p $PKG/etc/udev/rules.d
-  install  -c -m 644 rules.d/42-logitech-unify-permissions.rules $PKG/etc/udev/rules.d
-  sed -i 's/^#MODE/MODE/' $PKG/etc/udev/rules.d/42-logitech-unify-permissions.rules
+	cd Solaar-$version
+	/usr/bin/python3 setup.py build --build-lib=build/python
+	/usr/bin/python3 setup.py build --build-lib=build/python \
+		install --root=$PKG --optimize=1 --skip-build
+	mkdir -p $PKG/etc/udev/rules.d
+	install  -c -m 644 rules.d/42-logitech-unify-permissions.rules $PKG/etc/udev/rules.d
+	sed -i 's/^#MODE/MODE/' $PKG/etc/udev/rules.d/42-logitech-unify-permissions.rules
 }

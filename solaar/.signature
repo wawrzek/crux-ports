@@ -1,5 +1,5 @@
 untrusted comment: verify with /etc/ports/wawrzek.pub
-RWQXc2agtIcYBRhjFnI7ahasDGtDmwhkcXqDYPPKlSN7dYmNfpTnbGbDENXyEggrod7bS7sPNquvBFYVB6A1Ng9RPBMfQeFyxAo=
-SHA256 (Pkgfile) = 68969f8ed812c0cf3b937f3fb7d0f300d270cde95db131dd1710c13df1cc1c89
-SHA256 (.footprint) = 93987acf901b24e809e01d4b9dea476de971377dad0dacd32dc2be08c4d95eec
-SHA256 (1.1.19.tar.gz) = 9392a75bfe9faf14f1e9e5c1a29bfef9d5d8552529c870bdd026915f965230f2
+RWQXc2agtIcYBSHclmK5izcs+dB/3goDUb92dHUiivOenqg7GZIsMjvyw5CRS4gdlyZ/FpeXv2/iDu5F9j8BG0ytd2qI9NMEigk=
+SHA256 (Pkgfile) = 80eafba6d1dd5bcaaa96eb1930f7ff479dad32382f57e1e89f61a81ec0b8fa94
+SHA256 (.footprint) = 1e80435620db5e4a015c3b55276f920587e0725e33b3dc20c4fdb002ceb5dc87
+SHA256 (1.1.20.tar.gz) = faf3e1bf86a97766c1c0ad443cd4272bf23a77f5a2555c796e6d80e535cc7aeb
